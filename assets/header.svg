@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 220" role="img" aria-label="Christos Chatziioannou, automation and internal tools for finance and operations">
+<style>.f{stroke-dasharray:5 9;animation:m 1.6s linear infinite}@keyframes m{to{stroke-dashoffset:-14}}@media (prefers-reduced-motion:reduce){.f{animation:none}}</style>
+<defs><linearGradient id="g"><stop stop-color="#C8102E"/><stop offset="1" stop-color="#0171BD"/></linearGradient><clipPath id="c"><rect width="880" height="220" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="880" height="220" fill="#0D1117"/><rect y="214" width="880" height="6" fill="url(#g)"/></g>
+<g font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif" fill="#fff"><text x="44" y="102" font-size="42" font-weight="700">Christos Chatziioannou</text>
+<text x="44" y="140" font-size="20" fill="#B6C2CF">Automation and internal tools</text><text x="44" y="167" font-size="20" fill="#B6C2CF">for finance and operations</text></g>
+<g fill="none" stroke-width="2.5"><path class="f" d="M600 58C660 58 660 110 706 110" stroke="#C8102E"/><path class="f" d="M600 110H706" stroke="#8B98A5"/><path class="f" d="M600 162C660 162 660 110 706 110" stroke="#0171BD"/><path class="f" d="M758 110H814" stroke="#fff"/></g>
+<g><rect x="572" y="46" width="28" height="24" rx="4" fill="#C8102E"/><rect x="572" y="98" width="28" height="24" rx="4" fill="#8B98A5"/><rect x="572" y="150" width="28" height="24" rx="4" fill="#0171BD"/><rect x="814" y="96" width="28" height="28" rx="4" fill="#fff"/></g>
+<path d="M732 84l26 26-26 26-26-26z" fill="#0D1117" stroke="#fff" stroke-width="2.5"/><path d="M722 110l7 7 13-14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
